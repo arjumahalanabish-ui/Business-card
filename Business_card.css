@@ -1,0 +1,46 @@
+body{
+    margin: 20px;
+    background-color: #ff3cac;
+    background-image: 
+            radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+            radial-gradient(at 50% 0%, hsla(225,39%,30%,1) 0, transparent 50%), 
+            radial-gradient(at 100% 0%, hsla(339,49%,30%,1) 0, transparent 50%), 
+            radial-gradient(at 0% 100%, hsla(339,49%,30%,1) 0, transparent 50%), 
+            radial-gradient(at 100% 100%, hsla(253,16%,7%,1) 0, transparent 50%);
+    font: Verdana, Geneva, Tohama, sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.profile-pic{
+    width: 150px;
+    height: 150px;
+    padding-top: 10px;
+}
+
+.border{
+    border: 1px dotted blue;
+}
+
+.business-card{
+    width: 400px;
+    height: 200px;
+    display: inline-flex;
+    justify-content: center; /* justify-content: space-around;   in this case no need to put gap*/
+    gap: 20px; 
+    padding: 20px;
+    background-color: #ddebf8;
+    border-bottom: 5px solid #d8cefe;
+}
+
+.card-details{
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: #2b2839;
+
+}
